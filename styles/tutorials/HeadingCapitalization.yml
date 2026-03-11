@@ -7,6 +7,7 @@ match: $sentence
 indicators:
   - ':'
 exceptions:
+  - AppRole
   - OpenLDAP
   - Amazon
   - API
@@ -40,3 +41,7 @@ exceptions:
   - Visual
   - VS
   - Windows
+  - Vault Agent
+  - Vault Enterprise
+  - Vault Proxy
+  
