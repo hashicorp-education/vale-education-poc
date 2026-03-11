@@ -1,0 +1,8 @@
+---
+extends: existence
+message: "Use relative links instead of full URL for devdot"
+level: error
+nonword: true
+scope: raw
+tokens:
+  - "(http|https)://developer.hashicorp.com/"

@@ -9,6 +9,7 @@ IoT
 JSON
 json
 jq
+loop-back
 LDAP
 OIDC
 pprof
@@ -18,3 +19,7 @@ SSL
 Syslog
 TLS
 macOS
+YAML
+namespace
+Unix
+proxied
